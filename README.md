@@ -69,4 +69,4 @@ Credits for a blender short about a fantasy world. (Checked on 26 December 2026.
 | [Wheat — FREE](https://sketchfab.com/3d-models/wheat-free-ddff74ac0661414a9478bd4d7581c854) | [Yaroslav Karas](https://sketchfab.com/yakaras) | [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) |
 | [Old Oak Root Scanned](https://sketchfab.com/3d-models/old-oak-root-scanned-3a79dd9a12cd4693b6e0cd591217fda9) | [Yurii3ddsinger](https://sketchfab.com/Yurii3ddsinger) | [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) |
 
-For DMCA please message.
+For DMCA please message on X.
